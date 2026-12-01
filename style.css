@@ -1,16 +1,69 @@
-body {
-    background-image: url(imagens/wellersonflores.jpeg);
-    background-size: contain;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color: #E8E5DA;
 }
 
-header {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
+header, footer {
+    background-color: #a0c4b8;
+    color: #fff;
 }
 
 main {
     display: flex;
     flex-direction: row;
     justify-content: center;
+}
+
+.img-fluid {
+    height: 750px;
+    width: 100%;
+}
+
+.logo {
+    height: 108px;
+    width: 350px;
+    justify-items: center;
+    margin: 18px;   
+}   
+
+.form-field {
+    background-color: #a0c4b8;  
+    display: block;
+    width: 60%;
+    margin: 0 auto;  
+}
+
+.agrupamento {
+    margin-top: 127px;
+}
+
+.cadastro {
+    text-align: center;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 45px;
+    margin: 32px;
+}
+
+.mb-3 {
+    font-family: "Cormorant Garamond", serif;
+    text-align: center;
+    margin: 15px;
+}
+
+.form-control {
+    width: 60%;
+    box-sizing: border-box;
+    display: block;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.strength {
+    width: 60%;
+    box-sizing: border-box
+    display: block;
+    width: 60%;
+    margin: 0 auto;
 }
