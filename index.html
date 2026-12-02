@@ -24,6 +24,7 @@
                         </div>
                         <div class="col-6">
                         <section class="agrupamento">
+                        <form id="formCadastro">
                         <h2 class="cadastro">Cadastro</h2>
                         <div class="mb-3">
                             <label for="formGroupExampleInput" class="form-label">Nome Completo:*</label>
@@ -41,7 +42,7 @@
 
                         <div class="mb-3">
                             <label for="password2" class="form-label">Digite sua senha</label>
-                            <input type="password" class="form-control" id="password2" placeholder="Digite sua senha">
+                            <input type="password" class="form-control" id="senha" placeholder="Digite sua senha">
                             <div class="strength" data-bs-strength>
                                 <div class="strength-segment"></div>
                                 <div class="strength-segment"></div>
@@ -53,13 +54,17 @@
 
                         <div class="mb-3">
                             <label for="senha" class="form-label">Confirmar senha:*</label>
-                            <input type="password" id="confirma-senha" class="form-control" placeholder="Confirme sua senha" required>
+                            <input type="password" id="confirmasenha" class="form-control" placeholder="Confirme sua senha" required>
                             <div id="validationServer01Valid" class="valid-feedback">Valido!</div>
                             <div id="validationServer01Invalid" class="invalid-feedback">Adicione um valido!</div>
                         </div>
-                        <button type="submit" id="btnCadastrar" class="form-field btn">
+                        <div >
+                        <button onclick="cadastrar()" 
+                                type="button" id="btnCadastrar" class="form-field btn" >
                             Cadastrar
                         </button>
+                        </div>
+                        </form>
                     </section>
                 </div>
             </div>
